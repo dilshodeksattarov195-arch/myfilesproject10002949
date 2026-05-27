@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "orderctringify",
+        "uuid": 17717592,
+        "checksum": "h9f9pn"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
